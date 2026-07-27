@@ -1,6 +1,6 @@
 # PracticeGame
 
-A modern, team-ready Roblox project managed with **Rojo**, **Rokit**, **Wally**, and Luau developer tooling.
+A modern, team-ready Roblox project managed with Rojo, Rokit, Wally, and Luau developer tooling.
 
 ---
 
@@ -8,10 +8,10 @@ A modern, team-ready Roblox project managed with **Rojo**, **Rokit**, **Wally**,
 
 This project uses [Rokit](https://github.com/rojo-rbx/rokit) as the toolchain manager to ensure all collaborators run identical tool versions locally:
 
-* _[Rojo](https://rojo.space/)** (`v7.7.0`) – Live-syncing code from the local filesystem (VS Code) into Roblox Studio in real time._
-* _[Wally](https://wally.run/)** (`v0.3.2`) – Luau package manager for managing third-party libraries (e.g., Janitor, Promise, Signal)._
-* _[StyLua](https://github.com/JohnnyMorganz/StyLua)** (`v2.5.2`) – Opinionated, automated code formatter for Luau._
-* _[Selene](https://github.com/Kampfkarren/selene)** (`v0.31.0`) – Static code analysis linter to catch runtime bugs, typos, and unused variables._
+* [Rojo](https://rojo.space/) (v7.7.0) – Live-syncing code from the local filesystem (VS Code) into Roblox Studio in real time.
+* [Wally](https://wally.run/) (v0.3.2) – Luau package manager for managing third-party libraries (e.g., Janitor, Promise, Signal).
+* [StyLua](https://github.com/JohnnyMorganz/StyLua) (v2.5.2) – Opinionated, automated code formatter for Luau.
+* [Selene](https://github.com/Kampfkarren/selene) (v0.31.0) – Static code analysis linter to catch runtime bugs, typos, and unused variables.
 
 ---
 
@@ -38,46 +38,46 @@ PracticeGame/
 ### Prerequisites
 
 Ensure you have the following installed on your machine:
-1. **[Git](https://git-scm.com/)**
-2. **[Rokit](https://github.com/rojo-rbx/rokit)**
-3. **[Roblox Studio](https://create.roblox.com/)** with the **Rojo Plugin** installed
+1. [Git](https://git-scm.com/)
+2. [Rokit](https://github.com/rojo-rbx/rokit)
+3. [Roblox Studio](https://create.roblox.com/) with the Rojo Plugin installed
 
 ### Local Setup for Collaborators
 
-1. **Clone the Repository:**
+1. Clone the Repository:
    ```bash
    git clone https://github.com/BeefyNomNom/PracticeGame.git
    cd PracticeGame
    ```
 
-2. **Install Locked Toolchain via Rokit:**
+2. Install Locked Toolchain via Rokit:
    ```bash
    rokit install
    ```
 
-3. **Install Dependencies via Wally:**
+3. Install Dependencies via Wally:
    ```bash
    wally install
    ```
 
-4. **Start the Rojo Sync Server:**
+4. Start the Rojo Sync Server:
    ```bash
    rojo serve
    ```
 
-5. **Connect in Roblox Studio:**
-   * Open Roblox Studio and navigate to **My Games** (or **Shared with Me** if collaborating).
-   * Open `PracticeGame`.
-   * Open the **Plugins** tab, click the **Rojo** plugin icon, and press **Connect**.
+5. Connect in Roblox Studio:
+   * Open Roblox Studio and navigate to My Games (or Shared with Me if collaborating).
+   * Open PracticeGame.
+   * Open the Plugins tab, click the Rojo plugin icon, and press Connect.
 
 ---
 
 ## 💻 Daily Development Workflow
 
 ### Scripting & Code (VS Code)
-* Write all code inside the `src/` directory in VS Code.
-* Saving any file (`Ctrl + S`) automatically syncs code to Roblox Studio via Rojo.
-* **Always run `git pull` before starting work** to fetch the latest commits from teammates.
+* Write all code inside the src/ directory in VS Code.
+* Saving any file (Ctrl + S) automatically syncs code to Roblox Studio via Rojo.
+* Always run git pull before starting work to fetch the latest commits from teammates.
 * Commit and push your code updates:
   ```bash
   git add .
@@ -86,7 +86,7 @@ Ensure you have the following installed on your machine:
   ```
 
 ### 3D Assets, UI, & Map Building (Roblox Studio)
-* Build models, assemble UI, or alter lighting directly inside Roblox Studio with **Team Create** enabled.
+* Build models, assemble UI, or alter lighting directly inside Roblox Studio with Team Create enabled.
 * Studio automatically syncs 3D/UI changes to the cloud for all active collaborators.
 * Script edits received via Rojo sync through Team Create to all connected team members.
 
@@ -96,8 +96,8 @@ Ensure you have the following installed on your machine:
 
 | Action | Command |
 | :--- | :--- |
-| **Start Rojo Server** | `rojo serve` |
-| **Install Tool Versions** | `rokit install` |
-| **Install Packages** | `wally install` |
-| **Format Luau Code** | `stylua src/` |
-| **Lint Code for Errors** | `selene src/` |
+| Start Rojo Server | `rojo serve` |
+| Install Tool Versions | `rokit install` |
+| Install Packages | `wally install` |
+| Format Luau Code | `stylua src/` |
+| Lint Code for Errors | `selene src/` |
