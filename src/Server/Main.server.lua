@@ -1,0 +1,1 @@
+print("🔥 Server Rojo sync works!")
