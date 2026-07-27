@@ -28,3 +28,31 @@ PracticeGame/
 ├── rokit.toml             # Rokit toolchain definitions
 ├── .gitignore             # Ignored Roblox place/model binaries
 └── PracticeGame.rbxlx     # Local development place file
+
+🚀 **Getting Started**
+Prerequisites
+
+Ensure you have Rokit installed on your system. Rokit will automatically install the correct versions of Rojo, Wally, StyLua, and Selene defined in rokit.toml.
+Local Setup
+
+    Clone the repository:
+    Bash
+    git clone [https://github.com/BeefyNomNom/PracticeGame.git](https://github.com/BeefyNomNom/PracticeGame.git)
+    cd PracticeGame
+    
+    Install tools via Rokit:
+    Bash
+    rokit install
+  
+    Start the Rojo sync server:
+    Bash
+    rojo serve
+
+    Connect in Roblox Studio:
+        Open PracticeGame.rbxlx in Roblox Studio.
+        Open the Rojo Plugin tab and click Connect.
+
+🔄 Workflow & Version Control
+    Scripts (src/): Written in VS Code, saved locally, and automatically tracked by Git.
+    3D Assets & UI: Created/edited directly in Roblox Studio and saved to PracticeGame.rbxlx.
+    Ignored Binaries: Place files (.rbxl/.rbxlx) and sourcemaps are kept out of Git via .gitignore to keep commits clean.
