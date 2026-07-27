@@ -8,10 +8,10 @@ A modern, team-ready Roblox project managed with **Rojo**, **Rokit**, **Wally**,
 
 This project uses [Rokit](https://github.com/rojo-rbx/rokit) as the toolchain manager to ensure all collaborators run identical tool versions locally:
 
-* **[Rojo](https://rojo.space/)** (`v7.7.0`) – Live-syncing code from the local filesystem (VS Code) into Roblox Studio in real time.
-* **[Wally](https://wally.run/)** (`v0.3.2`) – Luau package manager for managing third-party libraries (e.g., Janitor, Promise, Signal).
-* **[StyLua](https://github.com/JohnnyMorganz/StyLua)** (`v2.5.2`) – Opinionated, automated code formatter for Luau.
-* **[Selene](https://github.com/Kampfkarren/selene)** (`v0.31.0`) – Static code analysis linter to catch runtime bugs, typos, and unused variables.
+* _[Rojo](https://rojo.space/)** (`v7.7.0`) – Live-syncing code from the local filesystem (VS Code) into Roblox Studio in real time._
+* _[Wally](https://wally.run/)** (`v0.3.2`) – Luau package manager for managing third-party libraries (e.g., Janitor, Promise, Signal)._
+* _[StyLua](https://github.com/JohnnyMorganz/StyLua)** (`v2.5.2`) – Opinionated, automated code formatter for Luau._
+* _[Selene](https://github.com/Kampfkarren/selene)** (`v0.31.0`) – Static code analysis linter to catch runtime bugs, typos, and unused variables._
 
 ---
 
