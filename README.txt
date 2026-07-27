@@ -68,6 +68,8 @@ Ensure you have the following installed on your machine:
 5. Connect in Roblox Studio:
    * Open Roblox Studio and navigate to My Games (or Shared with Me if collaborating).
    * Open PracticeGame.
+   * Download the Rojo.rbxm here: https://github.com/rojo-rbx/rojo/releases#release-v7.7.0  
+   * Put this inside of your Roblox Studio Plugins folder
    * Open the Plugins tab, click the Rojo plugin icon, and press Connect.
 
 ---
